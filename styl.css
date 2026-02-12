@@ -1,0 +1,106 @@
+/* Reset basique */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background général */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Titre */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Carte du formulaire */
+form {
+    background: #ffffff;
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels texte */
+form label,
+form {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Inputs + textarea */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+
+/* Textarea resize */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Container boutons */
+button {
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Bouton envoyer */
+button[type="submit"] {
+    background: #667eea;
+    color: white;
+}
+
+/* Bouton afficher */
+button:not([type="submit"]) {
+    background: #f1f1f1;
+    color: #333;
+}
+
+/* Hover */
+button:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+/* Responsive mobile */
+@media (max-width: 480px) {
+    form {
+        padding: 20px;
+        margin: 10px;
+    }
+}
